@@ -41,7 +41,7 @@ https://raw.githubusercontent.com/Voya9e/QuantumultX-Config/main/QuantumultX.con
 
 - MITM 恢复上游 TLS 证书验证；邮件、AI、账户认证及已知金融域名排除解密。排除列表不是完整的金融域名清单。
 - 默认 DNS 使用阿里与腾讯双服务商 DoH；保留 iCloud、腾讯及微信原有专用 DNS 和 Apple 下载 alias。
-- 节点测速改为 HTTPS；免费订阅默认关闭。原有策略组和自动优选机制不变，请选择可信订阅；测速不等于可信度验证。
+- 节点测速保留 Quantumult X 兼容的 HTTP HEAD 地址；免费订阅默认关闭。原有策略组和自动优选机制不变，请选择可信订阅；测速不等于可信度验证。
 - 保留全部原有 Rewrite 订阅及本地重写配置；用户确认原远程资源实机测试通过，但部分源码未能独立安全审计。
 - 完整保留原有本地分流（含 X CDN、Google Play、Apple Relay、局域网、GeoIP 和 final 兜底），不新增本地规则；OneDrive 远程规则置于 Microsoft 前，实际命中以设备日志为准。
 - 导入前备份配置和私有 CA；不要公开 p12 或 passphrase。导入后核对实际 MITM 主机名、节点及规则，测试邮件、AI、银行、去广告、局域网访问及下载；出现异常先关闭 MITM。
