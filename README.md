@@ -40,7 +40,7 @@ https://raw.githubusercontent.com/Voya9e/QuantumultX-Config/main/QuantumultX.con
 ## 安全设计与使用注意事项
 
 - MITM 恢复上游 TLS 证书验证；邮件、AI、账户认证及已知金融域名排除解密。排除列表不是完整的金融域名清单。
-- 默认 DNS 使用阿里与腾讯双服务商 DoH；保留 iCloud、腾讯及微信原有专用 DNS 和 Apple 下载 alias。
+- 在 `[dns]` 的 `excluded_ssids` 中把 `wifi1, wifi2` 改为家庭 Wi-Fi 名称，并与本机 `running_mode_trigger` 保持一致。家庭网络使用系统 DNS，请确认 DHCP 下发的是路由器地址。其他网络默认使用 Cloudflare 和 Google DoH，请先测试可达性。保留 Apple 下载 alias，移除原有明文专用解析。
 - 节点测速保留 Quantumult X 兼容的 HTTP HEAD 地址；免费订阅默认关闭。原有策略组和自动优选机制不变，请选择可信订阅；测速不等于可信度验证。
 - 保留全部原有 Rewrite 订阅及本地重写配置；用户确认原远程资源实机测试通过，但部分源码未能独立安全审计。
 - 远程 AI 规则改用 MetaCubeX `category-ai-!cn.list`、Apple Intelligence 统一使用 Sukka 规则源，并关闭原生 QX 远程规则多余的 `opt-parser` 解析；`ASN.China.list` 移至远程规则末尾作国内 ASN 兜底。
