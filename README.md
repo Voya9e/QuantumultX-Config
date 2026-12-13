@@ -43,7 +43,8 @@ https://raw.githubusercontent.com/Voya9e/QuantumultX-Config/main/QuantumultX.con
 - 默认 DNS 使用阿里与腾讯双服务商 DoH；保留 iCloud、腾讯及微信原有专用 DNS 和 Apple 下载 alias。
 - 节点测速保留 Quantumult X 兼容的 HTTP HEAD 地址；免费订阅默认关闭。原有策略组和自动优选机制不变，请选择可信订阅；测速不等于可信度验证。
 - 保留全部原有 Rewrite 订阅及本地重写配置；用户确认原远程资源实机测试通过，但部分源码未能独立安全审计。
-- 完整保留原有本地分流（含 X CDN、Google Play、Apple Relay、局域网、GeoIP 和 final 兜底），不新增本地规则；OneDrive 远程规则置于 Microsoft 前，实际命中以设备日志为准。
+- 远程 AI 规则改用 MetaCubeX `category-ai-!cn.list`、Apple Intelligence 统一使用 Sukka 规则源，并关闭原生 QX 远程规则多余的 `opt-parser` 解析；`ASN.China.list` 移至远程规则末尾作国内 ASN 兜底。
+- 移除会误将 Google FCM 推送与更新域名强行直连的 `Unbreak.list`，将真正需要的腾讯视频、微信 DoH、友盟推送防误杀规则以及 Google Voice、OneDrive (`skyapi.live.net`)、Copilot/ChatGPT 补充规则收敛至 `[filter_local]`；`ddgksf2013.top` 指向 `漏网之鱼`。
 - 导入前备份配置和私有 CA；不要公开 p12 或 passphrase。导入后核对实际 MITM 主机名、节点及规则，测试邮件、AI、银行、去广告、局域网访问及下载；出现异常先关闭 MITM。
 
 ## 致谢
