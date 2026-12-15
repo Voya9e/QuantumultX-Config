@@ -21,6 +21,8 @@
 - 自动选择正则排除名称包含“网易”或“墨鱼”的节点
 - 保留原有本地分流、远程分流及远程重写配置，默认 DNS 使用 DoH
 
+- [AppleMusicAPI](https://github.com/Voya9e/Rules/tree/main/AppleMusicAPI) 在规则分流模式下将指定接口交给 `美国`，音频 CDN 沿用现有规则。家庭 Wi-Fi 使用全局直连时由路由器分流。
+
 ## 使用方式
 
 在 Quantumult X 中添加配置文件时，使用以下订阅地址：
