@@ -21,7 +21,7 @@
 - 自动选择正则排除名称包含“网易”或“墨鱼”的节点
 - 保留原有本地分流、远程分流及远程重写配置，默认 DNS 使用 DoH
 
-- [BankHK](https://github.com/Voya9e/Rules/blob/main/BankHK/BankHK.list) 通过远程订阅绑定同名策略组，与 Mihomo 版覆盖相同的银行及相关服务。图标与规则均位于 `BankHK/` 目录。
+- [BankHK](https://github.com/Voya9e/Rules/blob/main/BankHK/BankHK.list) 通过远程订阅绑定同名策略组，与 Mihomo 版覆盖相同的银行及相关服务。图标与规则均位于 `BankHK/` 目录。 `BankHK` 默认直连，可手动选区。升级后若保留了旧选择，请手动切回直连。
 - [AppleMusicAPI](https://github.com/Voya9e/Rules/tree/main/AppleMusicAPI) 在规则分流模式下将指定接口交给 `AppleMusic` 手动策略组（默认美国，可独立切换地区或直连），音频 CDN 沿用现有规则。家庭 Wi-Fi 使用全局直连时由路由器分流。
 
 ## 使用方式
